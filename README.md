@@ -1,5 +1,19 @@
 # poo-polimorfismo-2026
 
+OBS: Para conseguir enviar o trabalho eu retirei as pastas do SDL2, então o Makefile não irá compilar
+sem elas. A pasta `SDL2` (com `include`, `lib` e `bin`) e o arquivo `SDL2.dll` estão no repositório
+do projeto no GitHub: https://github.com/jsantos43/poo-polimorfismo-2026
+
+Para baixar:
+1. Abra o link acima e clique em **Code > Download ZIP**, ou clone com
+   `git clone https://github.com/jsantos43/poo-polimorfismo-2026`.
+2. Copie a pasta `SDL2` e o arquivo `SDL2.dll` para a mesma pasta onde estão o `main.cpp` e o `Makefile`.
+3. Compile e execute com `mingw32-make run`.
+
+O projeto usa a SDL2 versão 2.32.10 (mínimo 2.0.18, por causa do `SDL_RenderGeometry`) e o `Makefile`
+foi feito para MinGW no Windows. Quem já tiver a SDL2 instalada na máquina também pode compilar
+ajustando os caminhos `-I` e `-L` do `Makefile`.
+
 Trabalho de polimorfismo da matéria Programação Orientada a Objetos.
 Mostra 3 figuras (quadrado, retângulo e triângulo) se movendo numa janela SDL2.
 
