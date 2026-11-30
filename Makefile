@@ -1,10 +1,10 @@
-
 CXX = g++
 
 CXXFLAGS = -I SDL2/include
 LDFLAGS = -L SDL2/lib -lSDL2
 
-SRC = main.cpp
+# se criar uma figura nova, colocar o .cpp dela aqui
+SRC = main.cpp Figura.cpp Quadrado.cpp Retangulo.cpp Triangulo.cpp
 
 TARGET = programa.exe
 
